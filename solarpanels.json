@@ -77,7 +77,7 @@
             }
         },
         "warrantyYears": 1,
-        "lastChecked": "2026-10-28"
+        "lastChecked": "2026-11-28"
     },
     {
         "id": "ecoflow-2x-400w-portable",
@@ -87,14 +87,18 @@
         "category": "solar-panel",
         "formFactor": "portable",
         "region": "US",
-        "url": "https://us.ecoflow.com/products/400w-portable-solar-panel?variant=54553987612745",
+        "url": "https://us.ecoflow.com/products/ecoflow-400w-lightweight-portable-solar-panel?variant=67907765534793",
         "officialAffiliateUrl": null,
         "asin": "B09TKKYW7G",
+        "availability": {
+            "official": "unavailable",
+            "amazon": null
+        },
         "image": "https://raw.githubusercontent.com/GalaxyAX/power-station/refs/heads/main/img/EcoFlow%202%20x%20400W%20Portable%20Solar%20Panel.webp",
         "datasheetUrl": null,
         "price": {
             "currency": "USD",
-            "current": 1099,
+            "current": 1299,
             "original": 1398
         },
         "unitsPerPack": 2,
@@ -153,7 +157,7 @@
             }
         },
         "warrantyYears": 1,
-        "lastChecked": "2026-10-28"
+        "lastChecked": "2026-11-28"
     },
     {
         "id": "ecoflow-4x-400w-portable",
@@ -163,14 +167,18 @@
         "category": "solar-panel",
         "formFactor": "portable",
         "region": "US",
-        "url": "https://us.ecoflow.com/products/400w-portable-solar-panel?variant=55704637014089",
+        "url": "https://us.ecoflow.com/products/ecoflow-400w-lightweight-portable-solar-panel?variant=67907765600329",
         "officialAffiliateUrl": null,
         "asin": "B09TKKYW7G",
+        "availability": {
+            "official": "unavailable",
+            "amazon": null
+        },
         "image": "https://raw.githubusercontent.com/GalaxyAX/power-station/refs/heads/main/img/EcoFlow%204%20x%20400W%20Portable%20Solar%20Panel.webp",
         "datasheetUrl": null,
         "price": {
             "currency": "USD",
-            "current": 2099,
+            "current": 2499,
             "original": 4796
         },
         "unitsPerPack": 4,
@@ -229,7 +237,7 @@
             }
         },
         "warrantyYears": 1,
-        "lastChecked": "2026-10-28"
+        "lastChecked": "2026-11-28"
     },
     {
         "id": "ecoflow-nextgen-220w-bifacial",
@@ -242,11 +250,15 @@
         "url": "https://us.ecoflow.com/products/nextgen-220w-bifacial-portable-solar-panel?variant=41670394576969",
         "officialAffiliateUrl": null,
         "asin": "B0D2H94PS6",
+        "availability": {
+            "official": "unavailable",
+            "amazon": "unavailable"
+        },
         "image": "https://raw.githubusercontent.com/GalaxyAX/power-station/refs/heads/main/img/EcoFlow%20NextGen%20220W%20Bifacial%20Portable%20Solar%20Panel.webp",
         "datasheetUrl": null,
         "price": {
             "currency": "USD",
-            "current": 399,
+            "current": 449,
             "original": null
         },
         "unitsPerPack": 1,
@@ -307,7 +319,7 @@
             "operatingTempC": null
         },
         "warrantyYears": 1,
-        "lastChecked": "2026-10-05"
+        "lastChecked": "2026-11-28"
     },
     {
         "id": "ecoflow-2x-nextgen-220w-bifacial",
@@ -320,11 +332,15 @@
         "url": "https://us.ecoflow.com/products/nextgen-220w-bifacial-portable-solar-panel?variant=54553987547209",
         "officialAffiliateUrl": null,
         "asin": "B0D2H94PS6",
+        "availability": {
+            "official": "unavailable",
+            "amazon": "unavailable"
+        },
         "image": "https://raw.githubusercontent.com/GalaxyAX/power-station/refs/heads/main/img/EcoFlow%202%20x%20NextGen%20220W%20Bifacial%20Portable%20Solar%20Panel.webp",
         "datasheetUrl": null,
         "price": {
             "currency": "USD",
-            "current": 769,
+            "current": 878,
             "original": null
         },
         "unitsPerPack": 2,
@@ -385,7 +401,7 @@
             "operatingTempC": null
         },
         "warrantyYears": 1,
-        "lastChecked": "2026-10-28"
+        "lastChecked": "2026-11-28"
     },
     {
         "id": "ecoflow-125w-bifacial-modular",
@@ -398,6 +414,10 @@
         "url": "https://us.ecoflow.com/products/125w-bifacial-modular-solar-panel?variant=41838058537033",
         "officialAffiliateUrl": null,
         "asin": null,
+        "availability": {
+            "official": null,
+            "amazon": null
+        },
         "image": "https://raw.githubusercontent.com/GalaxyAX/power-station/refs/heads/main/img/EcoFlow%20125W%20Bifacial%20Modular%20Solar%20Panel.webp",
         "datasheetUrl": "https://manuals.ecoflow.com/product/125w-modular-solar-panel?lang=en_US",
         "price": {
@@ -462,7 +482,7 @@
             }
         },
         "warrantyYears": 5,
-        "lastChecked": "2026-10-20"
+        "lastChecked": "2026-11-28"
     },
     {
         "id": "ecoflow-nextgen-160w-portable",
@@ -475,11 +495,15 @@
         "url": "https://us.ecoflow.com/products/nextgen-160w-portable-solar-panel?variant=41682906218569",
         "officialAffiliateUrl": null,
         "asin": "B0D3VCQV6W",
+        "availability": {
+            "official": "unavailable",
+            "amazon": "available"
+        },
         "image": "https://raw.githubusercontent.com/GalaxyAX/power-station/refs/heads/main/img/EcoFlow%20NextGen%20160W%20Portable%20Solar%20Panel.webp",
         "datasheetUrl": "https://manuals.ecoflow.com/us/product/160w-solar-panel?lang=en_US",
         "price": {
             "currency": "USD",
-            "current": 249,
+            "current": 369,
             "original": null
         },
         "unitsPerPack": 1,
@@ -538,7 +562,7 @@
             }
         },
         "warrantyYears": 1,
-        "lastChecked": "2026-10-26"
+        "lastChecked": "2026-11-28"
     },
     {
         "id": "ecoflow-2x-nextgen-160w-portable",
@@ -550,12 +574,16 @@
         "region": "US",
         "url": "https://us.ecoflow.com/products/nextgen-160w-portable-solar-panel?variant=54724977918025",
         "officialAffiliateUrl": null,
-        "asin": "B0DLNPLX35",
+        "asin": "B0D3VCQV6W",
+        "availability": {
+            "official": "unavailable",
+            "amazon": "available"
+        },
         "image": "https://raw.githubusercontent.com/GalaxyAX/power-station/refs/heads/main/img/EcoFlow%20NextGen%202%20x%20160W%20Portable%20Solar%20Panel.webp",
         "datasheetUrl": "https://manuals.ecoflow.com/us/product/160w-solar-panel?lang=en_US",
         "price": {
             "currency": "USD",
-            "current": 699,
+            "current": 738,
             "original": null
         },
         "unitsPerPack": 2,
@@ -614,7 +642,7 @@
             }
         },
         "warrantyYears": 1,
-        "lastChecked": "2026-10-28"
+        "lastChecked": "2026-11-28"
     },
     {
         "id": "ecoflow-110w-portable",
@@ -627,6 +655,10 @@
         "url": "https://us.ecoflow.com/products/110w-portable-solar-panel?variant=39998109941833",
         "officialAffiliateUrl": null,
         "asin": "B0B7KY3D15",
+        "availability": {
+            "official": "unavailable",
+            "amazon": null
+        },
         "image": "https://raw.githubusercontent.com/GalaxyAX/power-station/refs/heads/main/img/EcoFlow%20110W%20Portable%20Solar%20Panel.webp",
         "datasheetUrl": "https://websiteoss.ecoflow.com/cms/upload/2024/5/30/EcoFlow%20110W%20Portable%20Solar%20Panel-User%20Manual%20V1.0%20(EN%2BDE%2BFR%2BIT%2BES%2BNL%2BRU%2BJP%2BKR%2BCHS%2BCHT)_1717062520219.pdf",
         "price": {
@@ -683,7 +715,7 @@
             }
         },
         "warrantyYears": 1,
-        "lastChecked": "2026-10-26"
+        "lastChecked": "2026-11-28"
     },
     {
         "id": "ecoflow-2x-110w-portable",
@@ -696,6 +728,10 @@
         "url": "https://us.ecoflow.com/products/110w-portable-solar-panel?variant=54834496897097",
         "officialAffiliateUrl": null,
         "asin": "B0B7KY3D15",
+        "availability": {
+            "official": "unavailable",
+            "amazon": null
+        },
         "image": "https://raw.githubusercontent.com/GalaxyAX/power-station/refs/heads/main/img/EcoFlow%202%20x%20110W%20Portable%20Solar%20Panel.webp",
         "datasheetUrl": "https://websiteoss.ecoflow.com/cms/upload/2024/5/30/EcoFlow%20110W%20Portable%20Solar%20Panel-User%20Manual%20V1.0%20(EN%2BDE%2BFR%2BIT%2BES%2BNL%2BRU%2BJP%2BKR%2BCHS%2BCHT)_1717062520219.pdf",
         "price": {
@@ -759,7 +795,7 @@
             }
         },
         "warrantyYears": 1,
-        "lastChecked": "2026-10-28"
+        "lastChecked": "2026-11-28"
     },
     {
         "id": "ecoflow-100w-flexible",
@@ -772,11 +808,15 @@
         "url": "https://us.ecoflow.com/products/100w-flexible-solar-panel?variant=40133447974985",
         "officialAffiliateUrl": null,
         "asin": "B0B6VBSVBT",
+        "availability": {
+            "official": "available",
+            "amazon": "available"
+        },
         "image": "https://raw.githubusercontent.com/GalaxyAX/power-station/refs/heads/main/img/EcoFlow%20100W%20Flexible%20Solar%20Panel.webp",
         "datasheetUrl": "https://websiteoss.ecoflow.com/cms/upload/2022/9/13/1468399432_1663042123171.pdf",
         "price": {
             "currency": "USD",
-            "current": 209,
+            "current": 229,
             "original": null
         },
         "unitsPerPack": 1,
@@ -821,7 +861,7 @@
             }
         },
         "warrantyYears": 3,
-        "lastChecked": "2026-10-28"
+        "lastChecked": "2026-11-28"
     },
     {
         "id": "ecoflow-45w-portable",
@@ -834,6 +874,10 @@
         "url": "https://us.ecoflow.com/products/45w-portable-solar-panel?variant=41731341353033",
         "officialAffiliateUrl": null,
         "asin": "B0F43LRHV9",
+        "availability": {
+            "official": "available",
+            "amazon": "available"
+        },
         "image": "https://raw.githubusercontent.com/GalaxyAX/power-station/refs/heads/main/img/EcoFlow%2045W%20Portable%20Solar%20Panel%20(Type-C).webp",
         "datasheetUrl": "https://manuals.ecoflow.com/us/product/45w-portable-solar-panel-type-c?lang=en_US",
         "price": {
@@ -894,7 +938,7 @@
             }
         },
         "warrantyYears": 1,
-        "lastChecked": "2026-10-27"
+        "lastChecked": "2026-11-28"
     },
     {
         "id": "ecoflow-256w-ev-model-3",
@@ -907,6 +951,10 @@
         "url": "https://us.ecoflow.com/products/ecoflow-heatguard-solar-film?variant=54376118583369",
         "officialAffiliateUrl": null,
         "asin": null,
+        "availability": {
+            "official": "available",
+            "amazon": null
+        },
         "image": "https://raw.githubusercontent.com/GalaxyAX/power-station/refs/heads/main/img/EcoFlow%20256W%20EV%20Solar%20Panel%20(for%20Model%203).webp",
         "datasheetUrl": null,
         "price": {
@@ -963,7 +1011,7 @@
             }
         },
         "warrantyYears": 2,
-        "lastChecked": "2026-10-28"
+        "lastChecked": "2026-11-28"
     },
     {
         "id": "ecoflow-290w-ev-model-y",
@@ -976,6 +1024,10 @@
         "url": "https://us.ecoflow.com/products/ecoflow-heatguard-solar-film?variant=54376118681673",
         "officialAffiliateUrl": null,
         "asin": null,
+        "availability": {
+            "official": "available",
+            "amazon": null
+        },
         "image": "https://raw.githubusercontent.com/GalaxyAX/power-station/refs/heads/main/img/EcoFlow%20290W%20EV%20Solar%20Panel%20(for%20Model%20Y).webp",
         "datasheetUrl": null,
         "price": {
@@ -1032,7 +1084,7 @@
             }
         },
         "warrantyYears": 2,
-        "lastChecked": "2026-10-28"
+        "lastChecked": "2026-11-28"
     },
     {
         "id": "ecoflow-175w-rigid",
@@ -1045,11 +1097,15 @@
         "url": "https://us.ecoflow.com/products/175w-rigid-solar-panel?variant=41362064179273",
         "officialAffiliateUrl": null,
         "asin": "B0DFW17DRY",
+        "availability": {
+            "official": "unavailable",
+            "amazon": "unavailable"
+        },
         "image": "https://raw.githubusercontent.com/GalaxyAX/power-station/refs/heads/main/img/EcoFlow%20175W%20Rigid%20Solar%20Panel.webp",
         "datasheetUrl": "https://websiteoss.ecoflow.com/cms/upload/2024/5/30/EcoFlow%20175W%20Rigid%20Solar%20Panel-Quick%20Start%20Guide%20V1.0_1717050113261.pdf",
         "price": {
             "currency": "USD",
-            "current": 249,
+            "current": 199,
             "original": null
         },
         "unitsPerPack": 1,
@@ -1098,7 +1154,7 @@
             "operatingTempC": null
         },
         "warrantyYears": 5,
-        "lastChecked": "2026-10-28"
+        "lastChecked": "2026-11-28"
     },
     {
         "id": "ecoflow-2x-100w-rigid",
@@ -1111,11 +1167,15 @@
         "url": "https://us.ecoflow.com/products/100w-rigid-solar-panel?variant=54781687758921",
         "officialAffiliateUrl": null,
         "asin": "B0B6VG4KJJ",
+        "availability": {
+            "official": "unavailable",
+            "amazon": "unavailable"
+        },
         "image": "https://raw.githubusercontent.com/GalaxyAX/power-station/refs/heads/main/img/EcoFlow%202%20x%20100W%20Rigid%20Solar%20Panel.webp",
         "datasheetUrl": null,
         "price": {
             "currency": "USD",
-            "current": 239,
+            "current": 399,
             "original": null
         },
         "unitsPerPack": 2,
@@ -1157,7 +1217,7 @@
             "operatingTempC": null
         },
         "warrantyYears": 5,
-        "lastChecked": "2026-10-28"
+        "lastChecked": "2026-11-28"
     },
     {
         "id": "bluetti-500w-solar-panel",
@@ -1237,7 +1297,7 @@
             }
         },
         "warrantyYears": 1,
-        "lastChecked": "2026-10-06"
+        "lastChecked": "2026-11-28"
     },
     {
         "id": "bluetti-pv100-fx-200w-set-of-2",
@@ -1310,7 +1370,7 @@
             }
         },
         "warrantyYears": 1,
-        "lastChecked": "2026-10-26"
+        "lastChecked": "2026-11-28"
     },
     {
         "id": "bluetti-pv350",
@@ -1326,7 +1386,7 @@
         "asin": "B09SD23Y6V",
         "availability": {
             "official": "available",
-            "amazon": null
+            "amazon": "available"
         },
         "image": "https://raw.githubusercontent.com/GalaxyAX/power-station/refs/heads/main/img/BLUETTI%20PV350%20Solar%20Panel%20%7C%20350W.webp",
         "datasheetUrl": "https://cdn.shopify.com/s/files/1/0536/3390/8911/files/PV350_User_Manaul_EN-JP_dad32495-6a16-494b-88da-aa19d84c9acb.pdf",
@@ -1391,7 +1451,7 @@
             }
         },
         "warrantyYears": 1,
-        "lastChecked": "2026-10-28"
+        "lastChecked": "2026-11-28"
     },
     {
         "id": "bluetti-sp200l",
@@ -1406,13 +1466,13 @@
         "asin": "B09B9RJLM7",
         "availability": {
             "official": "available",
-            "amazon": "available"
+            "amazon": null
         },
         "image": "https://raw.githubusercontent.com/GalaxyAX/power-station/refs/heads/main/img/BLUETTI%20SP200L%20Solar%20Panel%20%7C%20200W.webp",
         "datasheetUrl": "https://cdn.shopify.com/s/files/1/0536/3390/8911/files/PV200_User_Manaul_EN-DE.pdf",
         "price": {
             "currency": "USD",
-            "current": 329,
+            "current": 329.99,
             "original": 399
         },
         "unitsPerPack": 1,
@@ -1471,7 +1531,7 @@
             }
         },
         "warrantyYears": 1,
-        "lastChecked": "2026-10-26"
+        "lastChecked": "2026-11-28"
     },
     {
         "id": "bluetti-2x-sp200l",
@@ -1486,7 +1546,7 @@
         "asin": "B09B9RJLM7",
         "availability": {
             "official": "available",
-            "amazon": "available"
+            "amazon": null
         },
         "image": "https://raw.githubusercontent.com/GalaxyAX/power-station/refs/heads/main/img/BLUETTI%202*200W%20Solar%20Panel%20%7C%20400W.webp",
         "datasheetUrl": "https://cdn.shopify.com/s/files/1/0536/3390/8911/files/PV200_User_Manaul_EN-DE.pdf",
@@ -1551,7 +1611,7 @@
             }
         },
         "warrantyYears": 1,
-        "lastChecked": "2026-11-26"
+        "lastChecked": "2026-11-28"
     },
     {
         "id": "bluetti-3x-sp200l",
@@ -1566,7 +1626,7 @@
         "asin": "B09B9RJLM7",
         "availability": {
             "official": "available",
-            "amazon": "available"
+            "amazon": null
         },
         "image": "https://raw.githubusercontent.com/GalaxyAX/power-station/refs/heads/main/img/BLUETTI%203*200W%20Solar%20Panel%20%7C%20600W.webp",
         "datasheetUrl": "https://cdn.shopify.com/s/files/1/0536/3390/8911/files/PV200_User_Manaul_EN-DE.pdf",
@@ -1631,7 +1691,7 @@
             }
         },
         "warrantyYears": 1,
-        "lastChecked": "2026-11-26"
+        "lastChecked": "2026-11-28"
     },
     {
         "id": "bluetti-sp100l",
@@ -1704,7 +1764,7 @@
             }
         },
         "warrantyYears": 1,
-        "lastChecked": "2026-11-26"
+        "lastChecked": "2026-11-28"
     },
     {
         "id": "bluetti-2x-sp100l",
@@ -1777,7 +1837,7 @@
             }
         },
         "warrantyYears": 1,
-        "lastChecked": "2026-11-26"
+        "lastChecked": "2026-11-28"
     },
     {
         "id": "bluetti-3x-sp100l",
@@ -1850,7 +1910,7 @@
             }
         },
         "warrantyYears": 1,
-        "lastChecked": "2026-11-26"
+        "lastChecked": "2026-11-28"
     },
     {
         "id": "bluetti-pv100-fx-400w-set-of-4",
@@ -1923,7 +1983,7 @@
             }
         },
         "warrantyYears": 1,
-        "lastChecked": "2026-11-26"
+        "lastChecked": "2026-11-28"
     },
     {
         "id": "bluetti-pv100-fx-600w-set-of-6",
@@ -1996,7 +2056,7 @@
             }
         },
         "warrantyYears": 1,
-        "lastChecked": "2026-11-26"
+        "lastChecked": "2026-11-28"
     },
     {
         "id": "bluetti-sora-60",
@@ -2321,7 +2381,7 @@
             }
         },
         "warrantyYears": 5,
-        "lastChecked": "2026-11-21"
+        "lastChecked": "2026-11-28"
     },
     {
         "id": "jackery-solarsaga-100-light",
@@ -2405,7 +2465,7 @@
             }
         },
         "warrantyYears": 5,
-        "lastChecked": "2026-11-21"
+        "lastChecked": "2026-11-28"
     },
     {
         "id": "jackery-solarsaga-100-air",
@@ -2419,7 +2479,7 @@
         "officialAffiliateUrl": null,
         "asin": "B0FX8P4JST",
         "availability": {
-            "official": "available",
+            "official": "unavailable",
             "amazon": "unavailable"
         },
         "image": "https://raw.githubusercontent.com/GalaxyAX/power-station/refs/heads/main/img/Jackery%20SolarSaga%20100%20Air.webp",
@@ -2490,7 +2550,7 @@
             }
         },
         "warrantyYears": 1,
-        "lastChecked": "2026-11-21"
+        "lastChecked": "2026-11-28"
     },
     {
         "id": "jackery-solarsaga-40-air",
@@ -2565,6 +2625,6 @@
             }
         },
         "warrantyYears": 1,
-        "lastChecked": "2026-11-21"
+        "lastChecked": "2026-11-28"
     }
 ]
