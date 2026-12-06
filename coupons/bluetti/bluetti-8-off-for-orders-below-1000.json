@@ -15,7 +15,7 @@
     }
   ],
   "appliesTo": {
-    "scope": "products",
+    "scope": "sitewide",
     "productIds": [],
     "excludedProductIds": []
   },
