@@ -1,0 +1,31 @@
+{
+    "id": "bluetti-50-off-on-x60",
+    "brand": "BLUETTI",
+    "status": "active",
+    "regions": [
+        "US"
+    ],
+    "store": "official",
+    "currency": "USD",
+    "title": "$50 OFF on X60",
+    "code": "AFFX60",
+    "discount": [
+        {
+            "type": "amount",
+            "value": 50,
+            "minSpend": null
+        }
+    ],
+    "appliesTo": {
+        "scope": "products",
+        "productIds": ["bluetti-x60"],
+        "excludedProductIds": []
+    },
+    "terms": [
+        "Valid on X60 only."
+    ],
+    "url": null,
+    "affiliateUrl": "https://www.awin1.com/cread.php?awinmid=59271&awinaffid=3152954&ued=https%3A%2F%2Fwww.bluettipower.com%2Fproducts%2Fbluetti-x60-614wh-cpap-power-bank",
+    "starts": "2024-09-13",
+    "expires": "2050-12-31"
+}

@@ -1,0 +1,29 @@
+{
+  "id": "bluetti-8-off-for-orders-below-1000",
+  "brand": "BLUETTI",
+  "status": "active",
+  "regions": ["US"],
+  "store": "official",
+  "currency": "USD",
+  "title": "$8 Off for Orders Below $1000",
+  "code": "AFFSALE",
+  "discount": [
+    {
+      "type": "amount",
+      "value": 8,
+      "minSpend": null
+    }
+  ],
+  "appliesTo": {
+    "scope": "products",
+    "productIds": [],
+    "excludedProductIds": []
+  },
+  "terms": [
+    "Accessories not included."
+  ],
+  "url": null,
+  "affiliateUrl": "https://www.awin1.com/cread.php?awinmid=59271&awinaffid=3152954&ued=https%3A%2F%2Fwww.bluettipower.com",
+  "starts": "2026-05-28",
+  "expires": "2050-12-31"
+}

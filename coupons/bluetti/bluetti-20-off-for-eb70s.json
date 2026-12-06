@@ -1,0 +1,29 @@
+{
+  "id": "bluetti-20-off-for-eb70s",
+  "brand": "BLUETTI",
+  "status": "active",
+  "regions": ["all"],
+  "store": "official",
+  "currency": "USD",
+  "title": "$20 off for BLUETTI EB70S",
+  "code": "EB70S20",
+  "discount": [
+    {
+      "type": "amount",
+      "value": 20,
+      "minSpend": null
+    }
+  ],
+  "appliesTo": {
+    "scope": "products",
+    "productIds": [],
+    "excludedProductIds": []
+  },
+  "terms": [
+    "Valid on EB70S only."
+  ],
+  "url": null,
+  "affiliateUrl": "https://www.awin1.com/cread.php?awinmid=59271&awinaffid=3152954&ued=https%3A%2F%2Fwww.bluettipower.com%2Fproducts%2Feb70s-716wh-800w-portable-power-station-best-solar-generator-for-camping",
+  "starts": "2026-10-26",
+  "expires": "2036-12-31"
+}

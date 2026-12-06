@@ -1,0 +1,33 @@
+{
+    "id": "bluetti-10-off-on-x20",
+    "brand": "BLUETTI",
+    "status": "active",
+    "regions": [
+        "US"
+    ],
+    "store": "official",
+    "currency": "USD",
+    "title": "Save 10% OFF on X20",
+    "code": "AFFX20",
+    "discount": [
+        {
+            "type": "percent",
+            "value": 10,
+            "minSpend": null
+        }
+    ],
+    "appliesTo": {
+        "scope": "products",
+        "productIds": [
+            "bluetti-x20"
+        ],
+        "excludedProductIds": []
+    },
+    "terms": [
+        "Valid on X20 only."
+    ],
+    "url": null,
+    "affiliateUrl": "",
+    "starts": "2026-10-29",
+    "expires": "2050-12-31"
+}

@@ -1,0 +1,31 @@
+{
+    "id": "bluetti-30-off-on-x30",
+    "brand": "BLUETTI",
+    "status": "active",
+    "regions": [
+        "US"
+    ],
+    "store": "official",
+    "currency": "USD",
+    "title": "$30 OFF on X30",
+    "code": "AFFX30",
+    "discount": [
+        {
+            "type": "amount",
+            "value": 30,
+            "minSpend": null
+        }
+    ],
+    "appliesTo": {
+        "scope": "products",
+        "productIds": [],
+        "excludedProductIds": []
+    },
+    "terms": [
+        "Valid on X30 only."
+    ],
+    "url": null,
+    "affiliateUrl": "https://www.awin1.com/cread.php?awinmid=59271&awinaffid=3152954&ued=https%3A%2F%2Fwww.bluettipower.com%2Fproducts%2Fbluetti-x30-297wh-cpap-power-bank",
+    "starts": "2024-09-13",
+    "expires": "2050-12-31"
+}

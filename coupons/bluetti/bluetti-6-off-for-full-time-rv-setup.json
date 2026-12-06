@@ -1,0 +1,29 @@
+{
+  "id": "bluetti-6-off-for-full-time-rv-setup",
+  "brand": "BLUETTI",
+  "status": "active",
+  "regions": ["all"],
+  "store": "official",
+  "currency": "USD",
+  "title": "6% off for Full-Time RV Setup",
+  "code": "EB70S20",
+  "discount": [
+    {
+      "type": "percent",
+      "value": 6,
+      "minSpend": null
+    }
+  ],
+  "appliesTo": {
+    "scope": "products",
+    "productIds": [],
+    "excludedProductIds": []
+  },
+  "terms": [
+    "6% off for Full-Time RV Setup."
+  ],
+  "url": null,
+  "affiliateUrl": "https://www.awin1.com/cread.php?awinmid=59271&awinaffid=3152954&ued=https%3A%2F%2Fwww.bluettipower.com%2Fcollections%2Ffull-time-rv-setup",
+  "starts": "2026-05-13",
+  "expires": "2036-05-13"
+}

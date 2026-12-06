@@ -1,0 +1,36 @@
+{
+  "id": "bluetti-5-off-for-elite-300-and-its-bundles",
+  "brand": "BLUETTI",
+  "status": "active",
+  "regions": ["all"],
+  "store": "official",
+  "currency": "USD",
+  "title": "5% off for Elite 300 and its bundles",
+  "code": "ELITE300AFF",
+  "discount": [
+    {
+      "type": "percent",
+      "value": 5,
+      "minSpend": null
+    }
+  ],
+  "appliesTo": {
+    "scope": "products",
+    "productIds": [
+      "bluetti-elite-300",
+      "bluetti-elite-300-350w",
+      "bluetti-elite-300-500w",
+      "bluetti-elite-300-2x-200w",
+      "bluetti-elite-300-charger-1",
+      "bluetti-elite-300-charger-2"
+    ],
+    "excludedProductIds": []
+  },
+  "terms": [
+    "Valid on Elite 300 and its bundles only."
+  ],
+  "url": null,
+  "affiliateUrl": "https://www.awin1.com/cread.php?awinmid=59271&awinaffid=3152954&ued=https%3A%2F%2Fwww.bluettipower.com%2F",
+  "starts": "2026-10-26",
+  "expires": "2026-12-31"
+}

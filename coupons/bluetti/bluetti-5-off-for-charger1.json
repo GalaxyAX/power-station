@@ -1,0 +1,29 @@
+{
+  "id": "bluetti-5-off-for-charger1",
+  "brand": "BLUETTI",
+  "status": "active",
+  "regions": ["all"],
+  "store": "official",
+  "currency": "USD",
+  "title": "5% off for BLUETTI CHARGER 1",
+  "code": "AFFD60L",
+  "discount": [
+    {
+      "type": "percent",
+      "value": 5,
+      "minSpend": null
+    }
+  ],
+  "appliesTo": {
+    "scope": "products",
+    "productIds": [],
+    "excludedProductIds": []
+  },
+  "terms": [
+    "Valid on CHARGER 1 only."
+  ],
+  "url": null,
+  "affiliateUrl": "https://www.awin1.com/cread.php?awinmid=59271&awinaffid=3152954&ued=https%3A%2F%2Fwww.bluettipower.com%2Fproducts%2Fbluetti-charger-1",
+  "starts": "2026-10-26",
+  "expires": "2036-12-31"
+}

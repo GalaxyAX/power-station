@@ -1,0 +1,37 @@
+{
+    "id": "bluetti-5-off-for-elite-100-v2-and-its-bundles",
+    "brand": "BLUETTI",
+    "status": "active",
+    "regions": [
+        "US"
+    ],
+    "store": "official",
+    "currency": "USD",
+    "title": "5% off for Elite 100 V2 and its bundles",
+    "code": "ELITE5OFF",
+    "discount": [
+        {
+            "type": "percent",
+            "value": 5,
+            "minSpend": null
+        }
+    ],
+    "appliesTo": {
+        "scope": "products",
+        "productIds": [
+            "bluetti-elite-100-v2",
+            "bluetti-elite-100-v2-100w",
+            "bluetti-elite-100-v2-200w",
+            "bluetti-elite-100-v2-300w",
+            "bluetti-elite-100-v2-charger-2"
+        ],
+        "excludedProductIds": []
+    },
+    "terms": [
+        "Valid on Elite 100 V2 and its bundles only."
+    ],
+    "url": null,
+    "affiliateUrl": "https://www.awin1.com/cread.php?awinmid=59271&awinaffid=3152954&ued=https%3A%2F%2Fwww.bluettipower.com%2Fproducts%2Felite-100-v2-portable-power-station",
+    "starts": "2026-06-30",
+    "expires": "2050-12-31"
+}

@@ -1,0 +1,36 @@
+{
+  "id": "bluetti-5-off-elite-400-and-bundles",
+  "brand": "BLUETTI",
+  "status": "active",
+  "regions": ["all"],
+  "store": "official",
+  "currency": "USD",
+  "title": "5% off Elite 400 and its bundles",
+  "code": "ELITE400AFF",
+  "discount": [
+    {
+      "type": "percent",
+      "value": 5,
+      "minSpend": null
+    }
+  ],
+  "appliesTo": {
+    "scope": "products",
+    "productIds": [
+      "bluetti-elite-400",
+      "bluetti-elite-400-350w",
+      "bluetti-elite-400-500w",
+      "bluetti-elite-400-2x-200w",
+      "bluetti-elite-400-charger-1",
+      "bluetti-elite-400-charger-2"
+    ],
+    "excludedProductIds": []
+  },
+  "terms": [
+    "Valid on Elite 400 and its bundles only."
+  ],
+  "url": null,
+  "affiliateUrl": "https://www.awin1.com/cread.php?awinmid=59271&awinaffid=3152954&ued=https%3A%2F%2Fwww.bluettipower.com%2Fproducts%2Felite-400-portable-power-station",
+  "starts": "2026-10-26",
+  "expires": "2036-12-31"
+}

@@ -1,0 +1,29 @@
+{
+  "id": "bluetti-5-off-for-b500k",
+  "brand": "BLUETTI",
+  "status": "active",
+  "regions": ["all"],
+  "store": "official",
+  "currency": "USD",
+  "title": "5% off for Bluetti B500K",
+  "code": "B500KAFF6",
+  "discount": [
+    {
+      "type": "percent",
+      "value": 5,
+      "minSpend": null
+    }
+  ],
+  "appliesTo": {
+    "scope": "products",
+    "productIds": [],
+    "excludedProductIds": []
+  },
+  "terms": [
+    "Valid on B500K only."
+  ],
+  "url": null,
+  "affiliateUrl": "https://www.awin1.com/cread.php?awinmid=59271&awinaffid=3152954&ued=https%3A%2F%2Fwww.bluettipower.com%2Fproducts%2Fb500k-expansion-battery%3Fid%3D691186b04abc44066f33eb59%26variant%3D47893756903643%26ref%3DnaviMenu",
+  "starts": "2026-10-26",
+  "expires": "2036-12-31"
+}
