@@ -2,11 +2,13 @@
   "id": "bluetti-6-off-for-full-time-rv-setup",
   "brand": "BLUETTI",
   "status": "active",
-  "regions": ["all"],
+  "regions": [
+    "all"
+  ],
   "store": "official",
   "currency": "USD",
   "title": "6% off for Full-Time RV Setup",
-  "code": "EB70S20",
+  "code": "RVAFF6",
   "discount": [
     {
       "type": "percent",
@@ -16,7 +18,12 @@
   ],
   "appliesTo": {
     "scope": "products",
-    "productIds": [],
+    "productIds": [
+      "bluetti-5kwh-rv-kit",
+      "bluetti-10kwh-rv-kit",
+      "bluetti-5kwh-rv-kit-2x-100w",
+      "bluetti-5kwh-rv-kit-4x-100w"
+    ],
     "excludedProductIds": []
   },
   "terms": [
